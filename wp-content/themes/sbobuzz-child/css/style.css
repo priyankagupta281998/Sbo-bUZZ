@@ -1,0 +1,327 @@
+/**
+ * SBO Buzz Child — Base styles (brand fonts & legacy class support)
+ * Premium presentation lives in premium-redesign.css
+ */
+
+@font-face {
+	font-family: 'helvetica-neue-medium';
+	src: url('../fonts/helvetica-neue-medium.eot');
+	src: url('../fonts/helvetica-neue-medium.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/helvetica-neue-medium.woff') format('woff'),
+		url('../fonts/helvetica-neue-medium.ttf') format('truetype');
+	font-style: normal;
+	font-weight: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Helvetica_Light_Normal';
+	src: url('../fonts/Helvetica_Light_Normal.eot');
+	src: url('../fonts/Helvetica_Light_Normal.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Helvetica_Light_Normal.woff') format('woff'),
+		url('../fonts/Helvetica_Light_Normal.ttf') format('truetype');
+	font-style: normal;
+	font-weight: normal;
+	font-display: swap;
+}
+
+*,
+*:after,
+*:before {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+html,
+body {
+	font-family: 'Helvetica_Light_Normal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+	font-size: 18px;
+	line-height: 1.7;
+	font-weight: normal;
+	color: #000000;
+	padding: 0;
+	margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'helvetica-neue-medium', 'Helvetica Neue', Helvetica, Arial, sans-serif !important;
+}
+
+a {
+	color: #4b2976;
+}
+
+a,
+a:hover {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.clearfix:after {
+	content: " ";
+	visibility: hidden;
+	display: block;
+	height: 0;
+	clear: both;
+}
+
+ul, li {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	margin: 0 auto;
+	padding: 0 20px;
+	max-width: 1120px;
+}
+
+.container a {
+	color: #4b2976;
+}
+
+.header {
+	position: relative;
+	z-index: 2;
+}
+
+.logo {
+	float: left;
+	margin-top: 12px;
+}
+
+.social-icons {
+	float: right;
+	padding: 20px 0;
+}
+
+.social-icons a {
+	float: left;
+	margin-left: 10px;
+}
+
+.header-top {
+	text-align: center;
+}
+
+.header-bottom {
+	background: #7e48ba;
+	background: linear-gradient(to bottom, #7e48ba 0%, #250f3d 100%);
+	text-align: center;
+}
+
+.menu li a:hover {
+	color: #cccccc;
+}
+
+.menu li.current_page_item a {
+	color: #cccccc !important;
+}
+
+.menu li {
+	margin-right: 8px;
+	font-size: 14px;
+	line-height: 18px;
+	color: #FFFFFF;
+	font-weight: 600;
+	float: left;
+	display: block;
+}
+
+.menu li:last-child {
+	margin-right: 0;
+}
+
+.menu li a {
+	color: #FFFFFF;
+	text-transform: uppercase;
+	padding: 18px 12px;
+}
+
+.main-navigation ul ul {
+	background: linear-gradient(to bottom, #7e48ba 0%, #250f3d 100%);
+	display: flex;
+	flex-direction: column;
+	top: 54px;
+	padding: 5px 0;
+}
+
+.main-navigation ul ul > li {
+	margin: 0;
+}
+
+.main-navigation ul ul li > a {
+	padding: 7px 15px;
+	width: 230px;
+	text-align: left;
+}
+
+.menu-icon {
+	display: none;
+}
+
+.formatted-no {
+	display: inline-block;
+	font-size: 28px;
+	padding: 20px 10px;
+	text-align: center;
+}
+
+.section-footer {
+	font-size: 14px;
+	line-height: 16px;
+	color: #FFFFFF;
+	background: #7e48ba;
+	background: linear-gradient(to bottom, #7e48ba 0%, #250f3d 100%);
+	padding: 18px 0;
+}
+
+.footer-links ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.footer-links ul li {
+	display: inline-block;
+}
+
+.footer-links ul li:after {
+	content: "|";
+	margin: 0 10px;
+}
+
+.footer-links ul li:last-child::after {
+	display: none;
+}
+
+.footer-links {
+	margin-bottom: 10px;
+}
+
+.footer-links a {
+	color: #FFFFFF;
+	text-decoration: none;
+	text-transform: capitalize;
+}
+
+.footer-links a:first-child {
+	margin-left: 0;
+}
+
+.footer-links > a:hover {
+	color: #ccc;
+}
+
+.wpcf7-form {
+	background-image: url(../images/cont-bg.png);
+	background-position: left top;
+	background-repeat: repeat;
+	padding: 25px 28px 20px 26px;
+}
+
+.wpcf7-form label {
+	margin-bottom: 5px;
+	display: inline-block;
+}
+
+.wpcf7-form label:after {
+	content: "*";
+	color: red;
+	margin-left: 5px;
+}
+
+.wpcf7-form .input-text-field {
+	background: #fff;
+	border: 1px solid #4b2976;
+	border-radius: 6px;
+	font-size: 18px;
+	padding: 12px;
+	width: 100%;
+	margin: 0 0 15px;
+}
+
+.wpcf7-form .wpcf7-submit {
+	background: #4b2976;
+	color: #fff;
+	font-family: helvetica-neue-medium, sans-serif;
+	font-size: 18px;
+	height: auto;
+	padding: 14px 28px;
+	text-transform: uppercase;
+	width: auto;
+	border: medium none;
+	cursor: pointer;
+}
+
+.cont-num {
+	background: rgba(0, 0, 0, 0) url("../images/phone-icon.png") no-repeat scroll 0 0;
+	font-size: 18px;
+	line-height: 48px;
+	padding: 0 0 0 70px;
+}
+
+.cont-email {
+	background: rgba(0, 0, 0, 0) url("../images/mail-icon.png") no-repeat scroll 0 0;
+	font-size: 18px;
+	line-height: 48px;
+	padding: 0 0 0 70px;
+}
+
+.contact-address {
+	background: rgba(0, 0, 0, 0) url("../images/address-icon.png") no-repeat scroll 0 0;
+	font-size: 18px;
+	line-height: 48px;
+	padding: 0 0 0 70px;
+}
+
+p.contact-address {
+	line-height: 24px;
+	margin-top: 20px;
+}
+
+.normal-page h2 {
+	color: #4B2976;
+}
+
+.sitemap ul {
+	margin: 0;
+}
+
+.sitemap .elementor-widget-container h5 {
+	display: none;
+}
+
+.sitemap li {
+	background: rgba(0, 0, 0, 0) url(../images/arrow.png) no-repeat scroll 0 2px;
+	font-size: 18px;
+	line-height: 28px;
+	padding: 0 0 0 30px;
+	text-transform: capitalize;
+	vertical-align: middle;
+	margin-right: 0;
+	display: inherit;
+	float: none;
+}
+
+.sitemap li a {
+	color: #000 !important;
+}
+
+.banner-section .e-hosted-video {
+	padding-bottom: calc(100vh - 240px) !important;
+}
+
+.banner-section .e-hosted-video video {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	min-width: 100%;
+	min-height: 100%;
+	width: auto;
+	height: auto;
+	-webkit-transform: translateX(-50%) translateY(-50%);
+	transform: translateX(-50%) translateY(-50%);
+}

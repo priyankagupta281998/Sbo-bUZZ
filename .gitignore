@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Local reference dumps (optional large HTML pulls)
+reference/homepage-full.html
+
+# WordPress runtime (if a full install is added later)
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+*.sql

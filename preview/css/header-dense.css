@@ -1,0 +1,328 @@
+/**
+ * Compact single-bar premium header
+ * Removes empty white gap — logo | nav | actions in one row
+ */
+
+.sbo-header--dense {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  border-bottom: 1px solid var(--sbo-border);
+  box-shadow: 0 1px 0 rgba(75, 41, 118, 0.04);
+}
+
+.sbo-header--dense.is-scrolled {
+  box-shadow: 0 12px 36px rgba(37, 15, 61, 0.1);
+}
+
+.sbo-header--dense .sbo-header__bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  max-width: var(--sbo-container-wide);
+}
+
+.sbo-header--dense .sbo-header__brand {
+  flex: 0 0 auto;
+}
+
+.sbo-header--dense .sbo-header__brand img,
+.sbo-header--dense .custom-logo {
+  max-height: 48px;
+  width: auto;
+  display: block;
+}
+
+.sbo-header--dense .sbo-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.sbo-header--dense .sbo-nav__toggle {
+  display: none;
+}
+
+.sbo-header--dense .sbo-nav__menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+}
+
+.sbo-header--dense .sbo-nav__menu > li > a {
+  color: var(--sbo-primary);
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: transparent;
+  transition:
+    background 0.25s var(--sbo-ease),
+    color 0.25s var(--sbo-ease);
+}
+
+.sbo-header--dense .sbo-nav__menu > li > a::after {
+  left: 12px;
+  right: 12px;
+  bottom: 6px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--sbo-accent-alt), var(--sbo-accent));
+}
+
+.sbo-header--dense .sbo-nav__menu > li > a:hover,
+.sbo-header--dense .sbo-nav__menu > li.current-menu-item > a,
+.sbo-header--dense .sbo-nav__menu > li.is-active > a {
+  color: var(--sbo-primary);
+  background: var(--sbo-bg-soft);
+}
+
+/* Purple chevron on light nav */
+.sbo-header--dense .sbo-nav__menu > .menu-item-has-children > a {
+  padding-right: 26px;
+}
+
+.sbo-header--dense .sbo-nav__menu > .menu-item-has-children > a::before {
+  border-right-color: var(--sbo-primary);
+  border-bottom-color: var(--sbo-primary);
+  opacity: 0.7;
+  right: 10px;
+}
+
+.sbo-header--dense .sbo-nav__menu .sub-menu {
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, 8px);
+  border-radius: 14px;
+  min-width: 280px;
+  background:
+    linear-gradient(180deg, #3d1f63 0%, var(--sbo-nav-bottom) 100%);
+}
+
+.sbo-header--dense .sbo-nav__menu li:hover > .sub-menu,
+.sbo-header--dense .sbo-nav__menu li:focus-within > .sub-menu,
+.sbo-header--dense .sbo-nav__menu li.sbo-submenu-open > .sub-menu {
+  transform: translate(-50%, 0);
+}
+
+.sbo-header--dense .sbo-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.sbo-header--dense .sbo-header__badge {
+  padding: 3px;
+  border-radius: 8px;
+}
+
+.sbo-header--dense .sbo-header__badge img {
+  max-height: 36px;
+}
+
+.sbo-header--dense .sbo-header__phone a {
+  padding: 8px 12px;
+  font-size: 0.92rem;
+  gap: 8px;
+}
+
+.sbo-header--dense .sbo-header__phone a::before {
+  width: 6px;
+  height: 6px;
+  box-shadow: 0 0 0 3px rgba(97, 206, 112, 0.2);
+}
+
+.sbo-header--dense .sbo-header__social {
+  gap: 6px;
+}
+
+.sbo-header--dense .sbo-header__social a {
+  width: 34px;
+  height: 34px;
+}
+
+.sbo-header--dense .sbo-header__social img {
+  width: 15px;
+  height: 15px;
+}
+
+.sbo-header--dense .sbo-header__cta {
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--sbo-nav-top) 0%, var(--sbo-primary) 55%, var(--sbo-nav-bottom) 100%);
+  color: #fff !important;
+  box-shadow: 0 8px 20px rgba(75, 41, 118, 0.28);
+}
+
+.sbo-header--dense .sbo-header__cta::before {
+  background: linear-gradient(120deg, transparent 20%, rgba(255, 255, 255, 0.28) 50%, transparent 80%);
+}
+
+.sbo-header--dense .sbo-header__cta:hover {
+  background: var(--sbo-accent);
+  color: var(--sbo-nav-bottom) !important;
+  box-shadow: 0 12px 26px rgba(97, 206, 112, 0.35);
+}
+
+/* Hide duplicate Contact in menu when CTA is present (desktop) */
+@media (min-width: 1101px) {
+  .sbo-header--dense .sbo-nav__menu > li:last-child {
+    display: none;
+  }
+}
+
+/* Accent line under dense header */
+.sbo-header--dense::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--sbo-nav-bottom) 0%,
+    var(--sbo-nav-top) 35%,
+    var(--sbo-accent) 70%,
+    var(--sbo-accent-alt) 100%
+  );
+}
+
+/* Legacy two-row pieces unused in dense markup */
+.sbo-header--dense .sbo-header__top,
+.sbo-header--dense .sbo-header__nav-bar {
+  display: contents;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1200px) {
+  .sbo-header--dense .sbo-header__social {
+    display: none;
+  }
+
+  .sbo-header--dense .sbo-nav__menu > li > a {
+    padding: 10px 10px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 1100px) {
+  .sbo-header--dense .sbo-header__badge {
+    display: none;
+  }
+
+  .sbo-header--dense .sbo-header__bar {
+    gap: 12px;
+    min-height: 64px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sbo-header--dense .sbo-header__bar {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .sbo-header--dense .sbo-header__brand {
+    order: 1;
+  }
+
+  .sbo-header--dense .sbo-header__actions {
+    order: 2;
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  /* Flatten nav so toggle sits on the same row as logo/actions */
+  .sbo-header--dense .sbo-nav {
+    display: contents;
+  }
+
+  .sbo-header--dense .sbo-nav__toggle {
+    order: 3;
+    display: inline-flex;
+    margin-left: 0;
+    border-color: var(--sbo-primary);
+    background: var(--sbo-bg-soft);
+  }
+
+  .sbo-header--dense .sbo-nav__toggle span {
+    background: var(--sbo-primary);
+  }
+
+  .sbo-header--dense .menu-primary-container {
+    order: 4;
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .sbo-header--dense .sbo-nav__menu {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    padding: 4px 0 0;
+  }
+
+  .sbo-header--dense .sbo-nav.toggled .sbo-nav__menu,
+  body.sbo-nav-open .sbo-header--dense .sbo-nav__menu {
+    display: flex;
+  }
+
+  .sbo-header--dense .sbo-nav__menu > li > a {
+    border-radius: 10px;
+    margin: 2px 0;
+  }
+
+  .sbo-header--dense .sbo-nav__menu .sub-menu {
+    left: 0;
+    transform: none;
+    position: static;
+    display: none !important;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    margin: 4px 0 8px;
+  }
+
+  .sbo-header--dense .sbo-nav__menu li:hover > .sub-menu,
+  .sbo-header--dense .sbo-nav__menu li:focus-within > .sub-menu {
+    transform: none;
+  }
+
+  .sbo-header--dense .sbo-nav__menu li.sbo-submenu-open > .sub-menu {
+    display: flex !important;
+  }
+
+  .sbo-header--dense .sbo-header__phone a {
+    font-size: 0.85rem;
+    padding: 7px 10px;
+  }
+
+  .sbo-header--dense .sbo-header__cta {
+    padding: 9px 14px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sbo-header--dense .sbo-header__phone {
+    display: none;
+  }
+
+  .sbo-header--dense .sbo-header__brand img {
+    max-height: 42px;
+  }
+}

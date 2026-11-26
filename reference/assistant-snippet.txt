@@ -1,0 +1,48 @@
+﻿ 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="22" y1="2" x2="11" y2="13"/>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+      </svg>
+    </button>
+  </form>
+</div>
+
+<script>
+(function () {
+  var API_URL = "https://business-chatbot-b04v.onrender.com/api/chat";
+  var WELCOME_MESSAGE = "Hi! I'm the SBO Buzz assistant. Ask me about our web design, SEO, or marketing services.";
+
+  var launcher = document.getElementById("sbobuzz-chat-launcher");
+  var iconChat = document.getElementById("sbobuzz-icon-chat");
+  var iconClose = document.getElementById("sbobuzz-icon-close");
+  var chatWindow = document.getElementById("sbobuzz-chat-window");
+  var closeBtn = document.getElementById("sbobuzz-chat-close");
+  var messagesEl = document.getElementById("sbobuzz-chat-messages");
+  var form = document.getElementById("sbobuzz-chat-form");
+  var input = document.getElementById("sbobuzz-chat-input");
+  var sendBtn = document.getElementById("sbobuzz-chat-send");
+
+  var history = [];
+  var hasOpenedBefore = false;
+
+  // ---- helpers -------------------------------------------------------
+
+  function escapeHtml(str) {
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
+  // Turns plain-text URLs and US phone numbers into clickable links.
+  // Uses null-byte placeholder tokens so escaping never double-encodes
+  // the markup we insert for the links themselves.
+  function linkify(text) {
+    var placeholders = [];
+    var urlRegex = /\b((?:https?:\/\/|www\.)[^\s<]+[^\s<.,;:!?)])/gi;
+    var phoneRegex = /(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}\b/g;
+
+    var working = text.replace(urlRegex, function (match) {
+      var href = /^https?:\/\//i.test(match) ? match : "https://" + match;
+      var token = "\u0000" + placeholders.length + "\u0000";
+      placeholders.push(
+        '<a href="' + href + '" tar

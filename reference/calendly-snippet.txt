@@ -1,0 +1,23 @@
+﻿15a45 elementor-widget elementor-widget-html" data-id="3d15a45" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+					<!-- Calendly badge widget begin -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<script type="text/javascript">window.onload = function() { 
+jQuery(".calendly-badge-widget").on('click', function(){     
+        return gtag_report_conversion('https://sbobuzz.com/');       
+});
+Calendly.initBadgeWidget({ url: 'https://calendly.com/sbobuzz', text: 'Schedule time with me', color: '#0069ff', textColor: '#ffffff', branding: true }); 
+	
+}</script>
+<!-- Calendly badge widget end -->				</div>
+				</div>
+					</div>
+				</div>
+				</div>
+			
+	<footer id="colophon" class="site-footer">
+	<div class="section-footer">
+            <div class="container">   
+                <div class="footer-links">
+				<div class="menu-footermenu-container"><ul id="footer-menu" class=""><li id="menu-item-194" class="menu-item menu-item-type-post_type menu-item-ob

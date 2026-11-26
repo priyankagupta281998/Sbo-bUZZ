@@ -1,0 +1,56 @@
+/*
+Theme Name: sbobuzz Child
+Theme URI: https://sbobuzz.com/
+Template: sbobuzz
+Author: SBO Buzz
+Author URI: https://sbobuzz.com/
+Description: Premium agency redesign child theme for SBO Buzz. Preserves brand colors, fonts, content, Elementor layouts, CF7, and Yoast.
+Tags: custom-background,custom-logo,custom-menu,featured-images,threaded-comments,translation-ready
+Version: 2.0.0
+Text Domain: sbobuzz
+*/
+
+@import './css/style.css';
+
+/* Legacy mobile header safeguards (premium-redesign.css is authoritative) */
+@media (min-width: 901px) {
+	.menu-toggle {
+		display: none;
+	}
+	.main-navigation ul {
+		display: flex;
+	}
+}
+
+.bullets ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.bullets ul li {
+	background: rgba(0, 0, 0, 0) url(images/bullet.png) no-repeat scroll 0 5px;
+	padding: 0 0 0 20px;
+	vertical-align: middle;
+}
+
+.main-image img {
+	width: 100%;
+}
+
+.elementor-kit-48 a {
+	line-height: inherit !important;
+}
+
+.sitemap li a {
+	text-transform: capitalize;
+}
+
+.sitemap li.current_page_item {
+	display: none;
+}
+
+/* Blog width — refined further in premium-redesign.css */
+h1.entry-title {
+	line-height: 1.2;
+}
